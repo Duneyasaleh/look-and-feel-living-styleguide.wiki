@@ -1,4 +1,4 @@
-[Analyseren](#)
-[Ontwerpen](#)
-[Bouwen](#)
+### [Analyseren](#)
+### [Ontwerpen](#)
+### [Bouwen](#)
 
