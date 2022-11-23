@@ -8,5 +8,6 @@ Wij zaten met 11 personen voor de interface audit en dat betekent ook dat er 11 
 
 
 Zie hieronder het gekozen eindresultaat:
+
 [Interface audit (1).pdf](https://github.com/Duneyasaleh/look-and-feel-living-styleguide/files/10075042/Interface.audit.1.pdf)
 
