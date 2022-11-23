@@ -1,4 +1,4 @@
-Om de samenwerken goed te kunnen uitvoeren hebben wij elke persoon een taak geven, Mijn taak was de icons onderdeel, ik had veel vrij om zelf te kiezen welke icons gaan wij gebruiken in de styleguide.
+Om de samenwerken goed te kunnen uitvoeren hebben wij elke persoon een één taak gegeven, Mijn taak was de icons onderdeel, ik had veel vrij om zelf te kiezen welke icons gaan wij gebruiken in de styleguide.
 
 [taakverdeling-buurtcampusoost-styleguide.pdf](https://github.com/Duneyasaleh/look-and-feel-living-styleguide/files/10075504/taakverdeling-buurtcampusoost-styleguide.pdf)
 
